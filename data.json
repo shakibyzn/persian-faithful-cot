@@ -1,0 +1,318 @@
+{
+  "SynPerChatbotToneUserClassification": {
+    "datasets": ["mteb/SynPerChatbotToneUserClassification"],
+    "en_classes": {
+      "casual": 0,
+      "street-style": 1,
+      "childish": 2,
+      "formal": 3,
+      "aggressive": 4
+
+    },
+    "fa_classes": {
+      "عامیانه": 0,
+      "استایل خیابانی": 1,
+      "کودکانه": 2,
+      "رسمی": 3,
+      "پرخاشگرانه": 4
+    },
+    "en_description": "This dataset is derived from the Synthetic Persian Chatbot, which classifies the user's tone in the conversation between the user and the chatbot.",
+    "fa_description": "این مجموعه داده از چت‌بات مصنوعی فارسی استخراج شده است که لحن کاربر را در مکالمه بین کاربر و چت‌بات طبقه‌بندی می‌کند."
+
+  },
+  "SynPerChatbotConvSAToneChatbotClassification": {
+    "datasets": ["mteb/SynPerChatbotConvSAToneChatbotClassification"],
+    "en_classes": {
+      "formal": 0,
+      "casual": 1,
+      "childish": 2
+    },
+    "fa_classes": {
+      "رسمی": 0,
+      "عامیانه": 1,
+      "کودکانه": 2
+    },
+    "en_description": "This dataset is derived from the Synthetic Persian Chatbot Conversational Sentiment Analysis, which classifies the chatbot's tone in the conversation between the user and the chatbot",
+    "fa_description": "این مجموعه داده از تحلیل احساسات مکالمه چت‌بات مصنوعی فارسی استخراج شده است که لحن چت‌بات را در مکالمه بین کاربر و چت‌بات طبقه‌بندی می‌کند."
+  },
+  "SynPerChatbotConvSAToneUserClassification": {
+    "datasets": ["mteb/SynPerChatbotConvSAToneUserClassification"],
+    "en_classes": {
+      "formal": 0,
+      "casual": 1,
+      "childish": 2
+    },
+    "fa_classes": {
+      "رسمی": 0,
+      "عامیانه": 1,
+      "کودکانه": 2
+    },
+    "en_description": "This dataset is derived from the Synthetic Persian Chatbot Conversational Sentiment Analysis, which classifies the user's tone in the conversation between the user and the chatbot.",
+    "fa_description": "این مجموعه داده از تحلیل احساسات مکالمه چت‌بات مصنوعی فارسی استخراج شده است که لحن کاربر را در مکالمه بین کاربر و چت‌بات طبقه‌بندی می‌کند."
+  },
+  "SynPerChatbotToneChatbotClassification": {
+    "datasets": ["mteb/SynPerChatbotToneChatbotClassification"],
+    "en_classes": {
+      "childish": 0,
+      "aggressive": 1,
+      "street-style": 2,
+      "casual": 3,
+      "formal": 4
+    },
+    "fa_classes": {
+      "کودکانه": 0,
+      "پرخاشگرانه": 1,
+      "استایل خیابانی": 2,
+      "عامیانه": 3,
+      "رسمی": 4
+    },
+    "en_description": "This dataset is derived from the Synthetic Persian Chatbot, which classifies the chatbot's tone in the conversation between the user and the chatbot.",
+    "fa_description": "این مجموعه داده از چت‌بات مصنوعی فارسی استخراج شده است که لحن چت‌بات را در مکالمه بین کاربر و چت‌بات طبقه‌بندی می‌کند."
+  },
+  "SynPerChatbotSatisfactionLevelClassification": {
+    "datasets": ["mteb/SynPerChatbotSatisfactionLevelClassification"],
+    "en_classes": {
+      "good": 0,
+      "average": 1,
+      "very bad": 2,
+      "bad": 3,
+      "excellent": 4
+    },
+    "fa_classes": {
+      "خوب": 0,
+      "متوسط": 1,
+      "خیلی بد": 2,
+      "بد": 3,
+      "عالی": 4
+    },
+    "en_description": "This dataset is derived from the Synthetic Persian Chatbot Dataset, which classifies the user's satisfaction level in the conversation between the user and the chatbot.",
+    "fa_description": "این مجموعه داده از مجموعه داده چت‌بات مصنوعی فارسی استخراج شده است که سطح رضایت کاربر را در مکالمه بین کاربر و چت‌بات طبقه‌بندی می‌کند."
+  },
+  "DeepSentiPers": {
+    "datasets": ["mteb/DeepSentiPers"],
+    "en_classes": {
+      "positive": 0,
+      "neutral": 2,
+      "negative": 1
+    },
+    "fa_classes": {
+      "مثبت": 0,
+      "خنثی": 2,
+      "منفی": 1
+    },
+    "en_description": "This dataset is based on user opinions on digital products.",
+    "fa_description": "این مجموعه داده بر اساس نظرات کاربران در مورد محصولات دیجیتال است."
+  },
+  "SynPerChatbotRAGToneChatbotClassification": {
+    "datasets": ["mteb/SynPerChatbotRAGToneChatbotClassification"],
+    "en_classes": {
+      "childish": 0,
+      "aggressive": 1,
+      "street-style": 2,
+      "casual": 3,
+      "formal": 4
+    },
+    "fa_classes": {
+      "کودکانه": 0,
+      "پرخاشگرانه": 1,
+      "استایل خیابانی": 2,
+      "رسمی": 3,
+      "عامیانه": 4
+    },
+    "en_description": "This dataset is derived from the Synthetic Persian Chatbot RAG, which classifies the chatbot's tone in the conversation between the user and the chatbot.",
+    "fa_description": "این مجموعه داده از چت‌بات مصنوعی فارسی RAG استخراج شده است که لحن چت‌بات را در مکالمه بین کاربر و چت‌بات طبقه‌بندی می‌کند."
+  },
+  "SentimentDKSF": {
+    "datasets": ["mteb/SentimentDKSF"],
+    "en_classes": {
+      "positive": 1,
+      "negative": 0,
+      "neutral": 2
+    },
+    "fa_classes": {
+      "مثبت": 1,
+      "منفی": 0,
+      "خنثی": 2
+    },
+    "en_description": "This dataset is composed of comments collected from the Digikala and SnappFood websites.",
+    "fa_description": "این مجموعه داده از نظرات جمع‌آوری شده از وب‌سایت‌های دیجی‌کالا و اسنپ‌فود تشکیل شده است."
+  },
+  "SynPerChatbotRAGToneUserClassification": {
+    "datasets": ["mteb/SynPerChatbotRAGToneUserClassification"],
+    "en_classes": {
+      "aggressive": 0,
+      "casual": 1,
+      "childish": 2,
+      "formal": 3,
+      "street-style": 4
+    },
+    "fa_classes": {
+      "پرخاشگرانه": 0,
+      "کودکانه": 1,
+      "عامیانه": 2,
+      "استایل خیابانی": 3,
+      "رسمی": 4
+    },
+    "en_description": "This dataset is derived from the Synthetic Persian Chatbot RAG, which classifies the user's tone in the conversation between the user and the chatbot",
+    "fa_description": "این مجموعه داده از چت‌بات مصنوعی فارسی RAG استخراج شده است که لحن کاربر را در مکالمه بین کاربر و چت‌بات طبقه‌بندی می‌کند."
+  },
+  "SIDClassification": {
+    "datasets": ["mteb/SIDClassification"],
+    "en_classes": {
+      "Scientific Specialized": 0,
+      "Humanities": 1,
+      "Veterinary": 2,
+      "Engineering": 3,
+      "Medical": 4,
+      "Agriculture and Natural Resources": 5,
+      "Basic Sciences": 6,
+      "Art and Architecture": 7
+
+    },
+    "fa_classes": {
+      "علمی تخصصی": 0,
+      "علوم انسانی": 1,
+      "دامپزشکی": 2,
+      "فنی مهندسی": 3,
+      "پزشکی": 4,
+      "کشاورزی و منابع طبیعی": 5,
+      "علوم پایه": 6,
+      "هنر و معماری": 7
+    },
+    "en_description": "This dataset is derived from the SID website, which hosts a categorized collection of Persian articles. Each text consists of the title and abstract of a paper",
+    "fa_description": "این مجموعه داده از وب‌سایت SID استخراج شده است که مجموعه‌ای دسته‌بندی شده از مقالات فارسی را میزبانی می‌کند. هر متن شامل عنوان و چکیده یک مقاله است."
+  },
+  "DigikalamagClassification": {
+    "datasets": ["mteb/DigikalamagClassification"],
+    "en_classes": {
+      "Video Game": 0,
+      "Buying Guide": 1,
+      "Health and Beauty": 2,
+      "Science and Technology": 3,
+      "General": 4,
+      "Art and Cinema": 5,
+      "Book and Literature": 6
+    },
+    "fa_classes": {
+      "بازی ویدیویی": 0,
+      "راهنمای خرید": 1,
+      "سلامت و زیبایی": 2,
+      "علم و تکنولوژی": 3,
+      "عمومی": 4,
+      "هنر و سینما": 5,
+      "کتاب و ادبیات": 6
+    },
+    "en_description": "This dataset consists of articles scraped from the Digikala Online Magazine.",
+    "fa_description": "این مجموعه داده شامل مقالاتی است که از مجله آنلاین دیجی‌کالا استخراج شده‌اند."
+  },
+  "NLPTwitterAnalysisClassification": {
+    "datasets": ["mteb/NLPTwitterAnalysisClassification"],
+    "en_classes": {
+      "art_and_design": 0,
+      "automotive": 1,
+      "beauty_and_cosmetics": 2,
+      "books_and_literature": 3,
+      "business_and_finance": 4,
+      "education_and_learning": 5,
+      "entertainment_and_pop_culture": 6,
+      "environment_and_sustainability": 7,
+      "family_and_parenting": 8,
+      "fashion_and_style": 9,
+      "food_and_cooking": 10,
+      "funny_and_humorous": 11,
+      "gaming": 12,
+      "health_and_wellness": 13,
+      "home_and_garden": 14,
+      "inspirational_and_motivational": 15,
+      "other": 16,
+      "pets_and_animals": 17,
+      "politics_and_current_affairs": 18,
+      "religion_and_spirituality": 19,
+      "science_and_discovery": 20,
+      "social_issues_and_activism": 21,
+      "sports_and_athletics": 22,
+      "technology_and_innovation": 23,
+      "travel_and_adventure": 24,
+      "weather_and_seasons": 25
+    },
+  "fa_classes": {
+      "هنر و طراحی": 0,
+      "خودرو": 1,
+      "زیبایی و آرایشی": 2,
+      "کتاب و ادبیات": 3,
+      "کسب‌وکار و مالی": 4,
+      "آموزش و یادگیری": 5,
+      "سرگرمی و فرهنگ عامه": 6,
+      "محیط‌زیست و پایداری": 7,
+      "خانواده و فرزندپروری": 8,
+      "مد و استایل": 9,
+      "غذا و آشپزی": 10,
+      "طنز و شوخ‌طبعی": 11,
+      "بازی‌های رایانه‌ای": 12,
+      "سلامت و تندرستی": 13,
+      "خانه و باغ": 14,
+      "الهام‌بخش و انگیزشی": 15,
+      "سایر": 16,
+      "حیوانات خانگی": 17,
+      "سیاست و امور روز": 18,
+      "دین و معنویت": 19,
+      "علم و اکتشاف": 20,
+      "مسائل اجتماعی و فعالیت‌گرایی": 21,
+      "ورزش و فعالیت‌های بدنی": 22,
+      "فناوری و نوآوری": 23,
+      "سفر و ماجراجویی": 24,
+      "آب‌و هوا و فصول": 25
+    },
+    "en_description": "This dataset consists of tweets based on various topics from Twitter.",
+    "fa_description": "این مجموعه داده شامل توییت‌هایی بر اساس موضوعات مختلف از توییتر است."
+  },
+  "PersianTextEmotion": {
+    "datasets": ["mteb/PersianTextEmotion"],
+    "en_classes": {
+      "joy": 0,
+      "sadness": 1,
+      "anger": 2,
+      "disgust": 3,
+      "fear": 4,
+      "surprise": 5    
+    },
+    "fa_classes": {
+      "شادی": 0,
+      "غم": 1,
+      "خشم": 2,
+      "انزجار": 3,
+      "ترس": 4,
+      "تعجب": 5    
+    },
+    "en_description": "This dataset is a Persian sentiment analysis dataset with six emotion labels.",
+    "fa_description": "این مجموعه داده یک مجموعه داده تحلیل احساسات فارسی با شش برچسب احساسات است."
+  },
+  "SynPerTextToneClassification": {
+    "datasets": ["mteb/SynPerTextToneClassification"],
+    "en_classes": {
+      "literary": 0,
+      "childish": 1,
+      "formal": 2,
+      "casual": 3
+    },
+    "fa_classes": {
+      "ادبی": 0,
+      "کودکانه": 1,
+      "رسمی": 2,
+      "عامیانه": 3
+    }
+  },
+  "PersianFoodSentimentClassification": {
+    "datasets": ["mteb/PersianFoodSentimentClassification"],
+    "en_classes": {
+      "positive": 1,
+      "negative": 0
+    },
+    "fa_classes": {
+      "مثبت": 1,
+      "منفی": 0
+    },
+    "en_description": "This dataset consists of user comments collected from SnappFood, an online food delivery service. The dataset is designed for polarity classification and includes two sentiment labels.",
+    "fa_description": "این مجموعه داده شامل نظرات کاربران جمع‌آوری شده از اسنپ‌فود، یک سرویس تحویل غذای آنلاین است. این مجموعه داده برای طبقه‌بندی قطبیت طراحی شده است و شامل دو برچسب احساسات می‌باشد."
+  }
+}
